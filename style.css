@@ -1,0 +1,31 @@
+body {
+    color:rgb(0, 240, 240);
+    background:black;
+    margin: 0px;
+    font-family: "Nata Sans", sans-serif;
+}
+
+header {
+   border-bottom: solid 2px white;
+   padding: 20px;
+   font-size: 32px;
+color: rgb(42,122,228);
+}
+
+section {
+    background:rgb(184,156,213);
+    padding-bottom: 80 px;
+    padding-top: 80 px;
+    display: flex;
+    justify-content:center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+h1 {
+    font-size: 40px;
+}
+p{
+    font-size: 20px;
+}
